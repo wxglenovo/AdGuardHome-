@@ -1,7 +1,7 @@
 ! =====================
 ! AdGuardHome 白名单
-! 更新时间: 2026-11-30 06:37:17 CST
-! 总条数: 3565
+! 更新时间: 2026-11-30 07:39:18 CST
+! 总条数: 3566
 ! =====================
 
 @@||*/assets/js/common/juqery/
@@ -841,6 +841,7 @@
 @@||cdn-net.com/cc.js
 @@||dcdirtylaundry.com/cdn-cgi/challenge-platform/$~third-party
 @@||cloudflare.com/cdn-cgi/trace$domain=d1milano.com|gingerfulhair.com|infyspringboard.onwingspan.com|injora.com|kiichin.com|myair.resmed.com|twgtea.com
+@@||meowwolf.com/cdn-cgi/zaraz/s.js$script,~third-party
 @@||crimemapping.com/cdn/*/analytics/eventtracking.js$~third-party
 @@||lamycosphere.com/cdn/shop/*/assets/pixel.gif$image,~third-party
 @@||qq.com/cgi-bin/*?sid=ads

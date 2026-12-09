@@ -1,7 +1,7 @@
 ! =====================
 ! AdGuardHome 白名单
-! 更新时间: 2026-12-09 09:45:33 CST
-! 总条数: 3567
+! 更新时间: 2026-12-09 11:09:16 CST
+! 总条数: 3569
 ! =====================
 
 @@||*/assets/js/common/juqery/
@@ -854,7 +854,8 @@
 @@||youku.com/cms/player/userinfo/
 @@||youku.com/cms/playlog/get?
 @@||scrippsdigital.com/cms/videojs/$stylesheet,domain=scrippsdigital.com
-@@||cohesionapps.com/cohesion/$domain=bankrate.com|frontier.com
+@@||bankrate.com/cohesion/cohesion-latest.min.js$script,domain=bankrate.com
+@@||cohesionapps.com/cohesion/cohesion-latest.min.js$domain=frontier.com
 @@||evil-inc.com/comic/advertising-age/$~third-party,xmlhttprequest
 @@||qiyipic.com/common/fix/pub_images/
 @@||53kf.com/company.php?arg=51fanli
@@ -3466,6 +3467,7 @@
 @@||content.viralize.tv^|
 @@||click.virt.exacttarget.com^|
 @@||click.virt.s*.exacttarget.com^|
+@@||tourism.visitorlando.com^|
 @@||ad.vivo.com.cn^
 @@||ad.vivo.com.cn^$~third-party
 @@||ads.vk.com^

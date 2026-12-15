@@ -1,7 +1,7 @@
 ! =====================
 ! AdGuardHome 白名单
-! 更新时间: 2026-12-15 15:22:09 CST
-! 总条数: 3560
+! 更新时间: 2026-12-15 16:58:01 CST
+! 总条数: 3559
 ! =====================
 
 @@||*/assets/js/common/juqery/
@@ -2727,7 +2727,6 @@
 @@||akamaihd.net/nbad/player/*/appmeasurement.js$domain=watch.nba.com
 @@||akamaihd.net/nbad/player/*/visitorapi.js$domain=watch.nba.com
 @@||jsdelivr.net/npm/devtools-detector$domain=9tsu.vip
-@@||jsdelivr.net/npm/sharer.js
 @@||aticdn.net/piano-analytics.js$domain=stuttgarter-nachrichten.de
 @@||ipip.net/ping.php?
 @@||azureedge.net/prod/smi/loader-config.json$domain=pressdemocrat.com

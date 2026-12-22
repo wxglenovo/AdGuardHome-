@@ -1,7 +1,7 @@
 ! =====================
 ! AdGuardHome 白名单
-! 更新时间: 2026-12-22 09:54:44 CST
-! 总条数: 3560
+! 更新时间: 2026-12-22 11:06:54 CST
+! 总条数: 3561
 ! =====================
 
 @@||*/assets/js/common/juqery/
@@ -3087,6 +3087,7 @@
 @@||upromania.ro/html/gdpr/gdpr.min.js$~third-party
 @@||imobiliare.ro/js/gtm.js$script,~third-party
 @@||ads.roblox.com/v1/sponsored-pages$xmlhttprequest,domain=roblox.com
+@@||delivery.rocketcdn.me/wp-content/cache/min/1/wp-content/themes/gurus/elements/widgets/js/counter.js$script,domain=go-next.de
 @@||ignitetv.rogers.com/js/api/fingerprint.js$script,~third-party
 @@||ads.rogersmedia.com^$subdocument,domain=cbc.ca
 @@||stash.roistat.com^|

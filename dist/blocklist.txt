@@ -1,7 +1,7 @@
 ! =====================
 ! AdGuardHome 黑名单
-! 更新时间: 2026-12-26 10:04:51 CST
-! 总条数: 1241082
+! 更新时间: 2026-12-26 11:58:02 CST
+! 总条数: 1241084
 ! =====================
 
 $$div[class="-adv-"]
@@ -570266,6 +570266,7 @@ wa3.i-3-i.info##[id^="ads_bb"]
 |news.iadsdk.apple.com^
 |tr.iadsdk.apple.com^
 |ut.iadsdk.apple.com^
+||cf.iadsdk.apple.com^
 ||ns.iadstatic1ision.net.daraz.com^
 ||go.iadvancenow.com^
 ||ns.iadvapac-ns2ion.net.daraz.com^
@@ -604090,6 +604091,7 @@ site.ip138.com###link
 ||load.ip3x4.deplay.nl^
 ||load.ip3x4.deplaykindertablet.de^
 ||content.ip4y.com.br^
+||*.ip6.arpa^
 ||htgb-a.ip6.ebs.net.daraz.com^
 ||ns.ip6.fw-emailvision.net.daraz.com^
 ||ns.ip6.net.emailvision.net.daraz.com^

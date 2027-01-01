@@ -1,7 +1,7 @@
 ! =====================
 ! AdGuardHome 白名单
-! 更新时间: 2027-01-02 03:06:22 CST
-! 总条数: 3564
+! 更新时间: 2027-01-02 05:10:47 CST
+! 总条数: 3563
 ! =====================
 
 @@||*/assets/js/common/juqery/
@@ -1438,7 +1438,6 @@
 @@||199it.com^$generichide
 @@||1keydata.com^$generichide
 @@||3dpchip.com^$generichide
-@@||423down.com^$generichide
 @@||4horlover.com^$generichide
 @@||5qidgde.com^$generichide
 @@||85po.com^$generichide

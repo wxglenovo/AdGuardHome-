@@ -1,7 +1,7 @@
 ! =====================
 ! AdGuardHome 白名单
-! 更新时间: 2027-01-01 07:05:31 CST
-! 总条数: 3566
+! 更新时间: 2027-01-01 08:58:55 CST
+! 总条数: 3564
 ! =====================
 
 @@||*/assets/js/common/juqery/
@@ -395,7 +395,6 @@
 @@||liveapi.cleverpush.com/websocket$websocket,domain=heise.de
 @@||tui.click/js/ads.js
 @@||tui.click^$generichide
-@@||h8ww9.clksz.com^
 @@||browser.cloud.ucweb.com^
 @@||console.cloud.google.com^$generichide
 @@||sdk-analytics-web.cloud.itau.com.br/index.js$script,domain=meu.userede.com.br
@@ -3245,7 +3244,6 @@
 @@||search.spotxchange.com/vmap/*&content_page_url=www.bsfuji.tv$xmlhttprequest,domain=imasdk.googleapis.com
 @@||api.sprig.com/sdk/1/environments/$xmlhttprequest,domain=developer.salesforce.com
 @@||cmp.springernature.com/production_live/$script,domain=scientificamerican.com
-@@||zmfcxr.srnky.com^
 @@||tvcom-static.ssl.cdn.cra.cz/*/videojs.ga.js$script,domain=tvcom.cz
 @@||obituaries.startribune.com^|
 @@||stats.statbroadcast.com/interface/webservice/event/$~third-party
